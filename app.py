@@ -9,8 +9,8 @@ from PIL import Image
 #Scripts\activate.bat 가상환경 접속
 
 # 1. 제미나이 API 키 설정 (자신의 API 키 입력)
-GENAI_API_KEY = "AQ.Ab8RN6LMzxlFTIB1MDHK7EjgdCR_PMrsDjPuh5NvHt1jRDKVig"
-genai.configure(api_key=GENAI_API_KEY)
+GENAI_API_KEY = "AQ.Ab8RN6JCFwt03QVfvYmxGtAzsEco6eohMHeMcKbq5Dso5mHKAA"
+genai.configure(api_key=st.secrets[GENAI_API_KEY])
 
 # 웹 페이지 설정
 st.set_page_config(page_title="키오스크 AI 도우미 (Gemini)", layout="centered")
