@@ -85,15 +85,3 @@ if user_input:
         except Exception as e:
             st.error("앗, 제미나이 AI와 통신 중 에러가 발생했어요. API 키를 확인해 주세요!")
             st.caption(f"오류 메시지: {e}")
-
-
-try:
-    # Gemini 모델 답변 생성하는 부분
-    response = model.generate_content(...)
-    st.write(response.text)
-
-except Exception as e:
-    if "429" in str(e):
-        st.warning("⏳ 사용량이 잠시 초과되었습니다. 약 1분 후 다시 시도해 주세요!")
-    else:
-        st.error(f"오류가 발생했습니다: {e}")
